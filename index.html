@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Family Maze</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Family Arcade</p>
+        <h1>Family Maze</h1>
+        <p class="subtitle">
+          Guide Sabrina through the maze, collect family tokens, and avoid the
+          roaming relatives chasing her through the corridors.
+        </p>
+      </section>
+
+      <section class="hud">
+        <div class="stat">
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Lives</span>
+          <strong id="lives">3</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Status</span>
+          <strong id="status">Playing</strong>
+        </div>
+      </section>
+
+      <section class="game-panel">
+        <div class="play-area">
+          <canvas
+            id="game"
+            width="672"
+            height="576"
+            aria-label="Pac-Man style game canvas"
+          ></canvas>
+          <div class="mobile-controls" aria-label="Touch controls">
+            <button class="control up" type="button" data-direction="up">Up</button>
+            <button class="control left" type="button" data-direction="left">Left</button>
+            <button class="control down" type="button" data-direction="down">Down</button>
+            <button class="control right" type="button" data-direction="right">Right</button>
+          </div>
+        </div>
+        <aside class="instructions">
+          <h2>How to Play</h2>
+          <p>Use arrow keys, WASD, or the touch controls to move Sabrina.</p>
+          <p>Collect every family token to clear the board.</p>
+          <p>Avoid the roaming relatives or you lose a life.</p>
+          <p>
+            Tokens rotate through Ronnie, Elana, Yoni, Racheli, Edan, Leetal,
+            Brett, and Lori Zbar.
+          </p>
+          <button id="restart" type="button">Restart Game</button>
+        </aside>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
